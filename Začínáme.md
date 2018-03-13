@@ -1,6 +1,7 @@
 Začínáme
 ==========
 
+## Šablony
 Pro přidání šablon do Pirátského fóra je nutné nejprve připravit svůj prohlížeč.
 Do něj musíte nainstalovat dva doplňky (rozšíření):
 * Violentmonkey* ([Firefox](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/) | [Chrome](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag))    
@@ -12,5 +13,3 @@ Dále si do již nainstalovaných rozšíření přidejte tyto dva scripty:
 * Pro Stylish: <https://userstyles.org/styles/156752/pirati-cz-forumbureauextension-templates-user-css>
 
 Poté otevřete nebo aktualizujte stránku Pirátského fóra. Nástroj šablon bude dostupný na stránce "Odeslat nový příspěvek" (nikoliv v editaci nebo odpovědích).
-
-
