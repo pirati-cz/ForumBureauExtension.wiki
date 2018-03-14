@@ -1,12 +1,13 @@
 **ForumBureauExtension** je balíček rozšíření do prohlížeče pro [forum.pirati.cz](https://forum.pirati.cz) přidávající pomocná tlačítka a šablony pro často opakované byrokratické úlohy.
 
-Začínáme
-==========
+# Začínáme
 Pro přidání libovolného rozšíření z ForumBureauExtension balíčku do Pirátského fóra je nutné nejprve připravit svůj prohlížeč.
 Do něj musíte nainstalovat dva doplňky (rozšíření):
 * Violentmonkey* ([Firefox](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/) | [Chrome](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag))    
 *mělo by být možné použít i Tampermonkey (které je například k dispozici i pro [Safari](https://tampermonkey.net/?browser=safari)) nebo Greasemonkey
 * Stylish ([Firefox](https://addons.mozilla.org/en-US/firefox/addon/stylish/) | [Chrome](https://chrome.google.com/webstore/detail/stylish-custom-themes-for/fjnbnpbmkenffdnngjfgmeleoegfcffe) | [Safari](http://sobolev.us/stylish/))
+
+Jednotlivá rozšíření z balíčku jsou na sobě nezávislá. Můžete nainstalovat libovolnou množinu balíčků.
 
 ## Šablony
 Do již nainstalovaných rozšíření přidejte tyto dva scripty:
