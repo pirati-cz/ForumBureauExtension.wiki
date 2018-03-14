@@ -138,3 +138,8 @@ Přidání tohoto modifikátoru zabezpečí, že bude doplněna hodnota ořezan�
 >`{Číslo schůze}` = 02/2018    
 `{Číslo schůze:url}` = 02_2018    
     
+
+***
+
+**Zveřejnění šablony:**    
+Pro zveřejnění šablony prosím kontaktujte mě, Ondřeje Kotase. Je to tak pouze při testovacím režimu, kdy jsou šablony umístěny na [Padu](https://pad.pirati.cz/).
