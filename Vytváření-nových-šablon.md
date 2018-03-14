@@ -142,4 +142,4 @@ Přidání tohoto modifikátoru zabezpečí, že bude doplněna hodnota ořezan�
 ***
 
 **Zveřejnění šablony:**    
-Pro zveřejnění šablony prosím kontaktujte mě, Ondřeje Kotase. Je to tak pouze při testovacím režimu, kdy jsou šablony umístěny na [Padu](https://pad.pirati.cz/).
+Pro zveřejnění šablony prosím kontaktujte mě, [Ondřeje Kotase](https://forum.pirati.cz/memberlist.php?mode=viewprofile&u=3817). Je to tak pouze při testovacím režimu, kdy jsou šablony umístěny na [Padu](https://pad.pirati.cz/).
