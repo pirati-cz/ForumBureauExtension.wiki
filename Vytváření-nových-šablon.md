@@ -88,25 +88,53 @@ Dovnitř bloku `<anketa></anketa>` můžete vložit následující pole:
 ***
 
 4. **Inteligentní formuláře**    
-Pomocí šablon můžete ulehčit práci i s jejich následnou úpravou. Pro použití inteligentního formuláře přidejte blok: 
+Šablony umožňují práci ještě více zjednodušit za použití inteligentního formuláře, který dovoluje přenést hodnoty z něj do předepsaného předmětu a těla příspěvku. Pro použití inteligentního formuláře přidejte blok: 
 >`<formular>`      
 ` `        
 `</formular>`   
      
 Dovnitř bloku `<formular></formular>` můžete vložit blok `<pole></pole>`.    
 `<pole></pole>` **musí mít definovaný typ**. Typ může nabývat hodnot jako [html input](https://www.w3schools.com/html/html_form_input_types.asp).    
->`<pole typ="text">Testovací pole</pole>`    
+>`<pole typ="text">Zástupná značka</pole>`    
 
 `<pole></pole>` _může mít definovaný formát_. Formát bude předvyplněn v políčku inteligentního formuláře.    
 >`<pole typ="text" format="__/201_">Číslo schůze</pole>`    
     
 Příklad:    
 
-    <formular>
-    <pole typ="text" format="__/201_">Číslo schůze</pole>
-    <pole typ="datetime-local">Datum a čas</pole>
-    <pole typ="text">Místo konání</pole>
-    <pole typ="url">Odkaz na místo konání</pole>
-    </formular>
+    <sablona>
+        <predmet>Zasedání MS Brno {Číslo schůze}</predmet>
+        <formular>
+            <pole typ="text" format="__/201_">Číslo schůze</pole>
+            <pole typ="datetime-local">Datum a čas</pole>
+            <pole typ="text">Místo konání</pole>
+            <pole typ="url">Odkaz na místo konání</pole>
+        </formular>
 
-<a href="https://github.com/pirati-cz/ForumBureauExtension/raw/master/docs/templates_empty_form.png"><img src="https://github.com/pirati-cz/ForumBureauExtension/raw/master/docs/templates_empty_form.png" width="600px"></a>
+        <obsah>Ahoj brněnští Piráti,
+    
+    Svolávám zasedání místního fóra, které proběhne [b]{Datum a čas} v [url="{Odkaz na místo konání}"]{Místo konání}[/url][/b].
+    
+    Zde můžete navrhovat body programu: https://pad.pirati.cz/p/ms_brno_{Číslo schůze:url}
+        </obsah>
+    </sablona>
+
+<a href="https://github.com/pirati-cz/ForumBureauExtension/raw/master/docs/templates_empty_form.png"><img src="https://github.com/pirati-cz/ForumBureauExtension/raw/master/docs/templates_empty_form.png" width="600px"></a>    
+    
+**Hodnoty z formuláře** lze použít v bloku `<predmet></predmet>` a `<obsah></obsah>`.
+Pro hodnotu pole >`<pole typ="text">Zástupná značka</pole>` na určitém místě použijte zástupnou značku `{Zástupná značka}`. Použijeme příklad výše a doplníme si hodnoty z formuláře do těla a předmětu: 
+
+    <predmet>Zasedání MS Brno {Číslo schůze}</predmet>   
+    <obsah>Ahoj brněnští Piráti,
+    
+    Svolávám zasedání místního fóra, které proběhne [b]{Datum a čas} v [url="{Odkaz na místo konání}"]{Místo konání}[/url][/b].
+    
+    Zde můžete navrhovat body programu: https://pad.pirati.cz/p/ms_brno_{Číslo schůze:url}
+    </obsah>
+    
+**Modifikátor :url**    
+V příkladu výše je na konci použita zástupná značka s modifikátorem `:url`.   
+Přidání tohoto modifikátoru zabezpečí, že bude doplněna hodnota ořezaná o nebezpečné znaky pro url adresy.
+>`{Číslo schůze}` = 02/2018    
+`{Číslo schůze:url}` = 02_2018    
+    
