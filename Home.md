@@ -14,5 +14,5 @@ Dále si do již nainstalovaných rozšíření přidejte tyto dva scripty:
 * Pro Violentmonkey: <https://github.com/pirati-cz/ForumBureauExtension/raw/master/ForumBureauExtension.Templates.user.js>
 * Pro Stylish: <https://userstyles.org/styles/156752/pirati-cz-forumbureauextension-templates-user-css>
 
-Poté otevřete nebo aktualizujte stránku Pirátského fóra. Nástroj šablon bude dostupný na stránce "Odeslat nový příspěvek" (nikoliv v editaci nebo odpovědích).     
+Poté otevřete nebo aktualizujte stránku Pirátského fóra. Nástroj šablon bude dostupný na stránce "Odeslat nové téma" (nikoliv v editaci nebo odpovědích).     
 Dále pokračujte na [použití šablon](https://github.com/pirati-cz/ForumBureauExtension/wiki/Pou%C5%BE%C3%ADv%C3%A1n%C3%AD-%C5%A1ablon).
