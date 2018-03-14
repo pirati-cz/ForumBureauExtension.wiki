@@ -15,3 +15,7 @@ Do již nainstalovaných rozšíření přidejte tyto dva scripty:
 
 Poté otevřete nebo aktualizujte stránku Pirátského fóra. Nástroj šablon bude dostupný na stránce "Odeslat nové téma" (nikoliv v editaci nebo odpovědích).     
 Dále pokračujte na [použití šablon](https://github.com/pirati-cz/ForumBureauExtension/wiki/Pou%C5%BE%C3%ADv%C3%A1n%C3%AD-%C5%A1ablon).
+
+## Hybrid starého a nového vzhledu fóra
+* Violentmonkey: <https://github.com/pirati-cz/ForumBureauExtension/raw/master/ForumStyle.user.js>
+* Stylish: <https://userstyles.org/styles/156434/style-for-forum-pirati-cz>
